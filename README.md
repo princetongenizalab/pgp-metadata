@@ -151,7 +151,7 @@ Specialized formats or other abbreviations used:
 
 1. Number of variables: 36
 
-2. Number of cases/rows: 36,282
+2. Number of cases/rows: 36,585
 
 3. Variable List: 
 
@@ -235,7 +235,7 @@ Specialized formats or other abbreviations used:
 
 1. Number of variables: 16
 
-2. Number of cases/rows: 36,778
+2. Number of cases/rows: 37,106
 
 3. Variable List: 
 
@@ -276,7 +276,7 @@ Specialized formats or other abbreviations used:
 
 1. Number of variables: 18
    
-2. Number of cases/rows: 756
+2. Number of cases/rows: 907
    
 3. Variable List: 
 	(The information for sources are all intended to help populate a bibliographic entry)
@@ -322,7 +322,7 @@ Specialized formats or other abbreviations used:
 
 1. Number of variables: 10
 
-2. Number of cases/rows: 25,280
+2. Number of cases/rows: 25,659
 
 3. Variable List: 
 
@@ -356,7 +356,7 @@ Specialized formats or other abbreviations used:
 
 1. Number of variables: 14
 
-2. Number of cases/rows: 2,067
+2. Number of cases/rows: 2,100
 
 3. Variable List: 
 
@@ -368,7 +368,7 @@ Specialized formats or other abbreviations used:
 	
 	social_role: Enslaved person, Jewish communal official, Jewish community member, Muslim judicial official, Other, State official
 	
-	auto_date_range: date range of person’s life populated from dated documents the person is connected to.	
+	active_date_range: date range of person’s life populated from dated documents the person is connected to.	
 	
 	manual_date_range: scholar input date range of person’s life from non-Geniza sources
 	
@@ -393,7 +393,7 @@ Specialized formats or other abbreviations used:
 
 1. Number of variables: 10
 
-2. Number of cases/rows: 565
+2. Number of cases/rows: 589
 
 3. Variable List: 
 
