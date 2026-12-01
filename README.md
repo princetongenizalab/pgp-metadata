@@ -368,7 +368,7 @@ Specialized formats or other abbreviations used:
 	
 	social_role: Enslaved person, Jewish communal official, Jewish community member, Muslim judicial official, Other, State official
 	
-	auto_date_range: date range of person’s life populated from dated documents the person is connected to.	
+	active_date_range: date range of person’s life populated from dated documents the person is connected to.	
 	
 	manual_date_range: scholar input date range of person’s life from non-Geniza sources
 	
