@@ -1,5 +1,20 @@
 # Change log for Geniza dataset
 
+## Version 1.3, December 2026
+
+### Data changes
+
+- Total 36,585 documents (+381)
+- Total 37,106 fragments (+328)
+- Total 907 sources (+151)
+- Total 25,659 footnotes (+379)
+- Total 2,100 people (+33)
+- Total 589 places (+24)
+
+### Structural changes
+
+- people: 1 field name changed: from "auto_date_range" to "active_date_range"
+
 ## Version 1.2, September 2026
 
 ### Data changes
