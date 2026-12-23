@@ -38,7 +38,6 @@ al-Gharbiyya (region),,Y,"30° 52′ 1″ N, 31° 1′ 40″ E",,Administrative 
 al-Ghuwwa,אלגווה,N,"16° 57′ 23″ N, 43° 1′ 46″ E",,The location of al-Ghuwwa is uncertain. This marker is only an approximation.,1,0,0,https://geniza.princeton.edu/places/al-ghuwwa/
 Algiers,"Argel, الجزائر",N,"36° 46′ 15″ N, 3° 3′ 21″ E",,,3,0,0,https://geniza.princeton.edu/places/algiers/
 al-Janad,,N,"13° 40′ 6″ N, 44° 9′ 59″ E",,,1,0,0,https://geniza.princeton.edu/places/al-janad/
-Irjanūs,Deir el-Garnus,N,"28° 36′ 35″ N, 30° 42′ 24″ E",,,1,0,0,https://geniza.princeton.edu/places/al-jarnus/
 al-Juwwa,,N,"13° 15′ 51″ N, 44° 3′ 36″ E",,"Precise location uncertain. Described by Ibn al-Mujāwir as near the fortress of Dumluwa, on the route to Taʿizz (https://shamela.ws/book/471/61). Also mentioned by al-Hamdānī.",1,0,0,https://geniza.princeton.edu/places/al-juwwa/
 al-Karak,الكرك,N,"31° 10′ 59″ N, 35° 42′ 0″ E",,,1,0,0,https://geniza.princeton.edu/places/al-karak/
 al-Khaḍra,الخضرة,N,"31° 10′ 40″ N, 30° 6′ 0″ E",,,2,0,0,https://geniza.princeton.edu/places/al-khadra/
@@ -128,7 +127,7 @@ Bandariyya,,N,"32° 56′ 25″ N, 21° 42′ 47″ E",,"According to T-S 10J20.
 Banhā,"بنها, ⲡⲁⲛⲁϩⲟ",N,"30° 27′ 36″ N, 31° 11′ 15″ E",,,17,0,0,https://geniza.princeton.edu/places/banha/
 Bāniyās,"באניאס, بانايس",N,"35° 11′ 23″ N, 35° 57′ 12″ E",,,0,0,0,https://geniza.princeton.edu/places/baniyas/
 Bāniyās (Golan),"Banias, Pamias, דן, מבצר דן, פאמיס, بانياس",N,"33° 14′ 54″ N, 35° 41′ 39″ E",,,3,1,0,https://geniza.princeton.edu/places/baniyas-golan/
-Baqqāshīn,,N,"30° 32′ 41″ N, 30° 32′ 44″ E",,,1,0,0,https://geniza.princeton.edu/places/baqqashin/
+Baqqāshīn,,N,"30° 32′ 13″ N, 31° 16′ 33″ E",,,1,0,0,https://geniza.princeton.edu/places/baqqashin/
 Baradā River,"Amana River, נהר אמנה, نهر بردى",N,,,,1,0,0,https://geniza.princeton.edu/places/barada-river/
 Barcelona,,N,"41° 23′ 13″ N, 2° 10′ 6″ E",,,2,0,0,https://geniza.princeton.edu/places/barcelona/
 Bardād,,N,"13° 30′ 30″ N, 43° 57′ 44″ E",,"Precise location uncertain. Ibn al-Mujāwir states that it is one of the four paths (masālik) of Mount Ṣabir: 
@@ -304,6 +303,7 @@ Imbāba,,N,"30° 5′ 33″ N, 31° 12′ 2″ E",,,1,0,0,https://geniza.princet
 India,"אלהנד, الهند",Y,,,,46,2,0,https://geniza.princeton.edu/places/india/
 Indian Ocean,بحر الهند,N,,,,1,0,0,https://geniza.princeton.edu/places/indian-ocean/
 Iraq,,Y,"32° 47′ 59″ N, 44° 17′ 59″ E",,,7,0,0,https://geniza.princeton.edu/places/iraq/
+Irjinnūs,"Dayr al-Jarnūs, Deir el-Garnus, Irjanūs",N,"28° 36′ 35″ N, 30° 42′ 24″ E",,"These coordinates are for Dayr al-Jarnūs. EGYLandscape places Ibn Mammātī's Irjinnūs at ʿIzbat al-Shuqr (28.80552, 30.89963) next to al-Fashn, 29 km away.",1,0,0,https://geniza.princeton.edu/places/irjinnus/
 Iṣfahān,اصفهان,N,"32° 40′ 4″ N, 51° 40′ 12″ E",,,2,0,0,https://geniza.princeton.edu/places/isfahan/
 Italy,"איטליה, إيطاليا",Y,"43° 2′ 37″ N, 12° 28′ 54″ E",,,1,0,0,https://geniza.princeton.edu/places/italy/
 Izmir,Smyrna,N,"38° 24′ 45″ N, 27° 8′ 18″ E",,,11,0,0,https://geniza.princeton.edu/places/izmir/
@@ -332,7 +332,7 @@ Kafr Kanna,"כפר כנא, كفر كنا",N,"32° 45′ 1″ N, 35° 20′ 26″
 Kafr Mandā,"כפר מנדה, كفر مندا",N,"32° 48′ 38″ N, 35° 15′ 40″ E",,,1,0,0,https://geniza.princeton.edu/places/kafr-manda/
 Kafr Ramāda,"כפר רמאדה, كفر رمادة",N,"30° 12′ 56″ N, 31° 13′ 59″ E",,,1,0,0,https://geniza.princeton.edu/places/kafr-ramada/
 Kafr Saʿdūn,كفر سعدون,N,"30° 57′ 21″ N, 30° 55′ 44″ E",,,1,0,0,https://geniza.princeton.edu/places/kafr-sa-dun/
-Kalabshā,Kalābsha,N,"23° 57′ 38″ N, 32° 52′ 4″ E",,,1,0,0,https://geniza.princeton.edu/places/kalabsha/
+Kalabshā,Kalābsha,N,"23° 33′ 5″ N, 32° 52′ 4″ E",,"Now submerged under Lake Nasser. The temple of Kalabshā was moved 50km north to 23.9606, 32.8678 in the 1960s.",1,0,0,https://geniza.princeton.edu/places/kalabsha/
 Kalah,,N,"6° 0′ 0″ N, 100° 20′ 59″ E",,"""Modern scholars have debated Kalah’s precise location on the Malay Peninsula since 1718, and they still haven’t reached a consensus. The medieval Arab geographers placed Kalah equidistant between Sīrāf, in Iran, and China (by which they probably meant southeastern Chinese ports); that would put it on the Malay peninsula, but it’s not clear that they knew precisely where. Modern scholars fall into three camps, two of which place Kalah on the thousand-kilometer stretch of coast between Phuket in modern Thailand and Klang in Malaysia."" ""Goitein located Kalah, probably correctly, on the west coast of the Malay Peninsula. He also identified it as Kedah, a port in the northwest corner of present-day Malaysia; that identification turns out to have been somewhat arbitrary."" (Rustow, ""Kalah in the Lands of Java: T-S Ar.30.42,"" Fragment of the Month (November 2021)",1,0,0,https://geniza.princeton.edu/places/kalah/
 Kamharī,"Cape Comorin, Kanniyakumari, Kanyakumari",N,"8° 5′ 16″ N, 77° 32′ 20″ E",,,1,0,0,https://geniza.princeton.edu/places/kamhari/
 Kanbāyat,"Cambay, כנבאית",N,"22° 19′ 5″ N, 72° 37′ 8″ E",,,1,0,0,https://geniza.princeton.edu/places/kanbayat/
@@ -580,7 +580,7 @@ Tangier,طنجة,N,"35° 45′ 54″ N, 5° 48′ 9″ W",,,1,0,0,https://geniza
 Tripoli (Ifrīqiya),"طرابلس, طرابلس الغرب, Ṭarābulus",N,"32° 53′ 24″ N, 13° 11′ 23″ E",,,73,2,0,https://geniza.princeton.edu/places/tarabulus-al-gharb/
 Tārān,,N,,,"Yāqūt (iii, 834) describes Tārān as an island in the Red Sea between the Gulf of Suez and the Gulf of ʿAqaba. It is a place with a whirlpool at the foot of a mountain, and it is the place where the winds from Egypt and Syria encounter each other, making it very dangerous to ships.",1,0,0,https://geniza.princeton.edu/places/taran/
 Tarsus,,N,"36° 55′ 3″ N, 34° 53′ 34″ E",,,1,0,0,https://geniza.princeton.edu/places/tarsus/
-Tarūja,تروجة,N,"30° 58′ 17″ N, 30° 10′ 22″ E",,,2,0,0,https://geniza.princeton.edu/places/taruja/
+Tarūja,"Turrūja, Turūja, تروجة",N,"30° 58′ 17″ N, 30° 10′ 22″ E",,,3,0,0,https://geniza.princeton.edu/places/taruja/
 Taṭāy,"תטאי, تطاي",N,"30° 41′ 53″ N, 31° 5′ 53″ E",,,6,0,0,https://geniza.princeton.edu/places/tatay/
 Tel Yaʿqūb,"Tepealtı, Tilyaqup",N,"37° 5′ 45″ N, 41° 22′ 15″ E",,,1,0,0,https://geniza.princeton.edu/places/tel-ya-qub/
 Thebes,,N,"38° 19′ 14″ N, 23° 19′ 4″ E",,,2,0,0,https://geniza.princeton.edu/places/thebes/
@@ -603,7 +603,6 @@ Tunis,تونس,N,"36° 48′ 21″ N, 10° 10′ 55″ E",,,9,0,0,https://geniza
 Ṭunūb,طنوب,N,"30° 41′ 18″ N, 30° 48′ 14″ E",,,1,0,0,https://geniza.princeton.edu/places/tunub/
 Turin,Torino,N,"45° 4′ 13″ N, 7° 41′ 12″ E",,,1,0,0,https://geniza.princeton.edu/places/turin/
 Turkey,טורקיה,Y,"38° 53′ 53″ N, 30° 52′ 16″ E",,,3,0,0,https://geniza.princeton.edu/places/turkey/
-Turūja,تروجة,N,"30° 30′ 0″ N, 30° 6′ 0″ E",,,1,0,0,https://geniza.princeton.edu/places/turuja/
 Tutun,"Tebtynis, تطون, ططون",N,"29° 6′ 25″ N, 30° 45′ 29″ E",al-Fayyūm,,7,0,0,https://geniza.princeton.edu/places/tutun/
 Tyana,Ṭuwāna,N,"37° 50′ 53″ N, 34° 36′ 29″ E",,,1,0,0,https://geniza.princeton.edu/places/tyana/
 Tyre,"צור, صور",N,"33° 16′ 13″ N, 35° 13′ 50″ E",,,91,3,0,https://geniza.princeton.edu/places/tyre/
